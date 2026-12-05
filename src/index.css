@@ -1,0 +1,163 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-carbon-50;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-carbon-500 text-gray-200 font-sans antialiased;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 50% -20%, rgba(16, 185, 129, 0.08), transparent),
+      radial-gradient(ellipse 60% 40% at 80% 80%, rgba(0, 255, 102, 0.04), transparent);
+    background-attachment: fixed;
+  }
+  ::selection {
+    @apply bg-emerald-500/30 text-emerald-50;
+  }
+}
+
+@layer utilities {
+  .font-serif {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+  .font-sans {
+    font-family: 'Inter', 'Space Grotesk', system-ui, sans-serif;
+  }
+
+  .text-glow {
+    text-shadow: 0 0 20px rgba(0, 255, 102, 0.35), 0 0 40px rgba(16, 185, 129, 0.15);
+  }
+
+  .text-glow-sm {
+    text-shadow: 0 0 12px rgba(0, 255, 102, 0.25);
+  }
+
+  .box-glow {
+    box-shadow: 0 0 30px rgba(0, 255, 102, 0.12), inset 0 0 20px rgba(0, 255, 102, 0.03);
+  }
+
+  .box-glow-strong {
+    box-shadow: 0 0 40px rgba(0, 255, 102, 0.25), 0 0 80px rgba(0, 255, 102, 0.1);
+  }
+
+  .border-glow {
+    border-color: rgba(0, 255, 102, 0.4);
+  }
+
+  .gradient-emerald {
+    background: linear-gradient(135deg, #10b981 0%, #00ff66 50%, #34d399 100%);
+  }
+
+  .gradient-emerald-text {
+    background: linear-gradient(135deg, #34d399 0%, #00ff66 50%, #10b981 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .glass {
+    background: rgba(11, 15, 12, 0.6);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+
+  .glass-light {
+    background: rgba(18, 22, 19, 0.5);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+  }
+
+  .topo-bg {
+    background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%2300ff66' stroke-width='0.4' opacity='0.12'%3E%3Cpath d='M0 40 Q20 25 40 40 T80 40' /%3E%3Cpath d='M0 60 Q20 45 40 60 T80 60' /%3E%3Cpath d='M0 20 Q20 5 40 20 T80 20' /%3E%3Cpath d='M0 0 Q20 -15 40 0 T80 0' /%3E%3Cpath d='M0 80 Q20 65 40 80 T80 80' /%3E%3C/g%3E%3C/svg%3E");
+  }
+
+  .grid-bg {
+    background-image:
+      linear-gradient(rgba(0, 255, 102, 0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0, 255, 102, 0.03) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .perspective-1000 {
+    perspective: 1000px;
+  }
+
+  .animate-fade-in {
+    animation: fadeIn 0.4s ease-out forwards;
+  }
+  .animate-fade-in-up {
+    animation: fadeInUp 0.5s ease-out forwards;
+  }
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #0b0f0c;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #10b981, #065f46);
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #00ff66, #10b981);
+}
+
+/* Range slider custom styles */
+input[type="range"].geo-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 6px;
+  border-radius: 3px;
+  background: linear-gradient(90deg, #064e3b, #10b981, #00ff66, #34d399);
+  outline: none;
+}
+input[type="range"].geo-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #00ff66;
+  border: 3px solid #0b0f0c;
+  box-shadow: 0 0 15px rgba(0, 255, 102, 0.6);
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+input[type="range"].geo-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.2);
+  box-shadow: 0 0 25px rgba(0, 255, 102, 0.8);
+}
+input[type="range"].geo-slider::-moz-range-thumb {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #00ff66;
+  border: 3px solid #0b0f0c;
+  box-shadow: 0 0 15px rgba(0, 255, 102, 0.6);
+  cursor: pointer;
+}

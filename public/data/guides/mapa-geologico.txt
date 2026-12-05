@@ -1,0 +1,579 @@
+    FACULTAD DE CIENCIAS NATURALES Y MUSEO
+       UNIVERSIDAD NACIONAL DE LA PLATA
+
+
+
+
+FUNDAMENTOS DE GEOLOGÍA
+     CUATRIMESTRAL
+
+
+
+GUÍA DE TRABAJOS PRÁCTICOS
+
+
+
+
+       MAPA GEOLÓGICO
+                                                MAPA GEOLÓGICO
+
+       Se recomienda repasar contenidos teóricos y prácticos de mapas y perfiles topográficos de
+Introducción a la Geología.
+
+
+                                                      INTRODUCCIÓN
+       Como parte de esta introducción a mapas y perfiles geológicos recordemos el ejercicio 1 de la guía
+de TP de Geología Estructural: los gráficos A y B (Fig. 1) representan dos sectores de la corteza donde se
+encuentran diferenciados los distintos tipos litológicos mediante rastras. La sucesión de rocas ha sido
+afectada por fallamiento. En la cara superior del block diagrama se representa una vista en planta (mapa
+geológico), mientras que la porción frontal representa un corte vertical y perpendicular al rumbo (perfil
+geológico). En este caso hipotético, la cara superior es plana, sin relieve; en un área real la superficie
+tendrá rasgos topográficos que quedarán representados con curvas de nivel.
+
+
+
+
+                        Fig. 1: Bloque diagrama de una sucesión de estratos afectado por fallamiento.
+
+
+
+                                                     MAPA GEOLÓGICO
+       Un mapa geológico es una representación gráfica, proyectada sobre un plano horizontal, de la
+intersección de los principales rasgos geológicos con la topografía de un área determinada. Estos rasgos
+comprenden, fundamentalmente, las distintas unidades de roca observables en ese lugar y su disposición
+estructural (contactos entre las diferentes unidades, pliegues, fallas, etc.). Para construirlo se utiliza un
+mapa topográfico base y sobre él se vuelca la localización areal de los principales tipos litológicos,
+diferenciándolos mediante símbolos, rastras o colores. Las estructuras se
+
+
+
+                                                                                                                1
+grafican mediante diferentes símbolos, así como la disposición de rumbos e inclinaciones medidos sobre
+el terreno.
+       La realización de un mapa geológico requiere de trabajos de campo, en los cuales se recolecta
+la información necesaria y se toman muestras de cada tipo de roca encontrado para su estudio en
+laboratorio. Con la brújula se mide la disposición de las estructuras más importantes (planos de
+estratificación, fallas, diaclasas, etc. Finalmente, toda la información es volcada en forma gráfica.
+Generalmente es necesario realizar uno o más perfiles geológicos para poder interpretar cómo
+continúan las distintas rocas y estructuras en el subsuelo o simplemente con fines descriptivos generales.
+Un perfil geológico es un perfil topográfico (a escala natural) en el cual se incorporan trazos que
+muestran la disposición de los contactos entre las diferentes rocas mapeadas, así como la disposición en
+profundidad de las fallas y pliegues. Es decir, un perfil geológico es la interpretación de la información
+geológica de una zona, representada en un corte o sección vertical.
+
+                                   CONFECCIÓN DE UN MAPA GEOLÓGICO
+       -Antes de efectuarse un trabajo geológico de campo, es necesario conseguir toda la
+información bibliográfica disponible, tanto geológica como topográfica. Además, si es posible, conseguir
+fotos aéreas e imágenes satelitales.
+       -A partir de la interpretación de la información recopilada, debe confeccionarseun mapa base.
+       -Trabajo de campo: se debe tomar nota en una libreta de la localización de cada cuerpode roca
+diferente que se encuentre, describirlo, muestrearlo, rotular cada muestra y medir rumbo e inclinación de
+sus contactos y/o estructuras a las que se vincule (planos de falla, flancos de pliegues, techo y/o piso del
+estrato si se trata de una roca sedimentaria, etc.). Últimamente, para el mapeo geológico también se
+están utilizando drones.
+       -Las unidades más viejas que existen en cualquier región suelen estar conformadas por rocas
+ígneas plutónicas y/o metamórficas. Este conjunto de rocas más viejas se lo conoce con el nombre de
+basamento. A las unidades sedimentarias más modernas se las denomina relleno sedimentario (entre
+otras denominaciones). El geólogo debe separar bien el basamento del relleno sedimentario, así como
+las diferentes unidades que conforman este último, entre las cuales también puede haber unidades
+volcánicas intercaladas.
+       -Con respecto a fallas y pliegues, es común observar que las fallas corten abruptamente la
+continuidad de otras estructuras. Muchas veces la misma topografía se encarga de poner de manifiesto la
+existencia de fallas, ya que en numerosas ocasiones los ríos y arroyos corren por encima de una falla.
+También suelen observarsecursos de agua paralelos a la estratificación.
+       -Debe recolectarse información de diversa índole que permita discernir el ambiente geológico en
+que se formó la roca y, en lo posible, su edad, por ejemplo, mediante la recolección de fósiles.
+       -Después del trabajo de campo, se procede al estudio detallado de las muestras recolectadas y al
+análisis e interpretación de los datos obtenidos, que permitirán la confección de un mapa
+
+
+
+                                                                                                               2
+geológico.
+
+
+       En síntesis, las etapas en la realización de un mapa geológico son:
+
+
+   1.​ Recopilación y análisis de antecedentes bibliográficos.
+
+   2.​ Interpretación de fotografías aéreas e imágenes satelitales.
+
+   3.​ Confección de un mapa base.
+
+   4.​ Trabajo de campo: Mapeo de unidades litológicas. Muestreo. Confección de perfiles.
+
+   5.​ Levantamiento estructural.
+
+   6.​ Análisis e interpretación de datos y muestras obtenidos.
+
+   7.​ Confección de mapa geológico.
+
+         INFORMACIÓN GEOLÓGICA QUE SE PUEDE EXTRAER DE UNAFOTOGRAFÍA AÉREA E
+                          IMAGEN SATELITAL
+       Las fotografías aéreas son una herramienta muy valiosa para el geólogo que se encuentra
+mapeando un área. Las fotos aéreas son imágenes tomadas desde un avión, normalmente a intervalos
+sucesivos, lo cual permite la visualización tridimensional de la topografía mediante una técnica especial y
+un instrumental apropiado. Se trata de una técnica fotográfica, ya que la foto se imprime sobre una
+película sensible. Las imágenes satelitales, en cambio, no son fotografías sino archivos electrónicos
+digitales. A diferencia de las fotos, las imágenes tomadas por satélites permiten cubrir áreas de trabajo
+más amplias y realizar diferentes tipos de procesamiento digital que brindan una variada información de
+acuerdo con el objetivo del trabajo.
+
+
+       En las fotografías aéreas e imágenes satelitales, las rocas pueden diferenciarse porque se ven
+con tonalidades y/o texturas diferentes. Hay rocas que suelen aparecer con tonos claros (las calizas, por
+ejemplo) y otras con tonos oscuros (rocas sedimentarias de grano muy fino, algunas rocas metamórficas,
+entre otras). Algunas rocas se ven con una textura fotográfica lisa, mientras que otras se ven con texturas
+menos homogéneas, con cambios de tonalidad. Muchas veces la textura que muestra un tipo rocoso es
+producto del sistema de drenaje que posee. Las rocas poseen distintas propiedades físicas (por su grado
+de consolidación, por ejemplo) y, por lo tanto, van a responder en forma muy diferente a la erosión. En las
+rocas estratificadas suelen observarse diseños de drenaje paralelos (en forma paralela a la
+estratificación) mientras que en las rocas no estratificadas no se observa ese paralelismo y los cursos de
+agua siguen patrones diferentes. Las fallas, siendo rasgos más o menos lineales que ponen en contacto
+abrupto rocas muy diferentes, suelen verse como líneas que separan tonos y/o texturas distintas.
+
+
+
+
+                                                                                                              3
+                                              DISCORDANCIA
+       Un concepto muy importante a tener en cuenta en mapas y perfiles geológicos es el de
+discordancia.
+       En una sucesión estratigráfica se suele encontrar una serie de estratos que se handepositado,
+uno después de otro, esencialmente sin interrupción; decimos entonces que los estratos son
+concordantes. Sin embargo, las sucesiones también pueden involucrar superficies que demuestran la
+interrupción de los procesos de sedimentación. Estas son denominadas discordancias y consisten en
+superficies de erosión o de no depositación que separan un conjunto de rocas más antiguo de otro más
+moderno, mediando entre ambos un hiatus. El hiatus es un período de tiempo relativamente extenso que
+no está representado en la sucesión de rocas, ya sea porquedurante el mismo no hubo sedimentación o
+porque, si la hubo, los depósitos fueron posteriormente erosionados. Una discordancia pone en evidencia
+procesos tectónicos de levantamiento y subsidencia. Cronológicamente, involucra un levantamiento, la
+consecuente erosión, luego subsidencia y nueva sedimentación.
+
+       Hay tres tipos de discordancia:.
+       La discordancia erosiva es una superficie que representa un período de erosión o no
+depositación, en la que los estratos situados por encima y por debajo de la misma son esencialmente
+paralelos. Los estratos más antiguos sufrieron levantamiento en bloque manteniendo su horizontalidad
+original. Con el levantamiento del terreno, fueron erosionados, luego se produjo una subsidencia que
+habilitó un nuevo período de sedimentación.
+
+
+
+
+       δ erosiva
+
+
+
+       La discordancia angular tiene como característica que las rocas que están por debajo de ella
+han sido deformadas, por lo que se presentan inclinadas o plegadas, a diferencia de las que están por
+encima, que reposan en forma de estratos horizontales paralelos a la superficie de la discordancia. En
+este caso, se produjo un período de deformación (plegamiento o inclinación) y levantamiento, la
+consecuente erosión, subsidenciay nueva depositación.
+
+
+
+
+                                                                                                          4
+                    δ angular
+
+
+      Denominamos no concordancia (o inconformidad) a la superficie de erosión en laque las rocas
+infrayacentes son ígneas o metamórficas (basamento cristalino) notablemente más antiguas que las
+suprayacentes (materiales sedimentarios más modernos). Las rocas ígneas y metamórficas se producen
+a grandes profundidades; por lo tanto, las inconformidades representan grandes levantamientos
+tectónicos que permiten que el basamento sea expuesto en superficie. Esto demuestra un proceso de
+erosión muy importante (denudación). Posteriormente se registra subsidencia y se habilita una nueva
+sedimentación.
+
+
+
+
+      MAPAS EN ARGENTINA -ESCALAS
+
+
+      En Argentina existe cartografía geológica a escala 1:250.000 de gran parte del territorio nacional y
+a escala 1:100.000 de regiones con mayor interés geológico-minero. La información obtenida del
+relevamiento sistemático del territorio permite ubicar a estas hojas geológicas en un ámbito regional
+mayor; en este marco, se realizan mapas de síntesis regionales a escala 1:5.000.000 y 1:2.500.000 y
+mapas provinciales a escala 1:750.000 y 1:500.000.
+
+
+
+
+                                                                                                             5
+        Fig. 2: El mapa muestra en rojo (negro en fotocopia) las hojas 1:250.000 finalizadas del Servicio GeológicoMinero
+Argentino (SEGEMAR).
+
+
+
+        EL MAPA: ¿Qué información brinda?
+        Una Hoja Geológica no es solamente un mapa; contiene: título, escala (gráfica y numérica),
+referencias cartográficas (símbolos topográficos), referencias geológicas (rastras litológicas y símbolos
+estructurales), un cuadro estratigráfico (ordenamiento temporal de las unidades reconocidas), ubicación
+del mapa, indicación del o los autores, fecha de realización, sector de realización de uno (o más)
+perfil(es) geológico(s), indicación del Norte y las coordenadas (longitud/latitud). Junto con la Hoja
+Geológica se publica normalmente un informe geológico (memoria) que incluye descripción de las
+diferentes unidades de rocas, columnas estratigráficas, unidades geocronológicas, análisis de unidades
+fosilíferas, etc.
+
+
+
+                Hoja 4569-6 «Meseta El Curioso»
+
+
+
+
+                Escala Numérica​                 1:100.000
+
+
+
+
+                                                                                                                            6
+                        Escala Gráfica
+
+
+
+
+              10​            Curva de nivel Indicador                     ​ Cursos de agua temporarios
+                             de altitud
+
+
+                                                                           Cursos de agua permanente
+                    ​       Cota
+
+                                                                         Población
+
+
+                                                                7​       Ruta Nacional
+
+                                                               40​       Ruta Nacional
+
+                                                                       Camino pavimentado
+
+
+
+​
+
+
+
+
+           En un cuadro estratigráfico se muestran las unidades litoestratigráficas presentes en la región. Las
+    unidades litoestratigráficas son cuerpos definidos de rocas sedimentarias, ígneas o metamórficas, o la
+    asociación de dos o más de estos tipos de rocas, distinguibles y delimitables sobre la base de
+    características litológicas observables y de sus relaciones estratigráficas. Son esencialmente unidades
+    prácticas de trabajo geológico que sirven para el mapeo y para estudiar y describir la estratigrafía,
+    estructura local y regional, historia geológica, recursos económicos, etc.
+
+                                                                                                                  7
+       Las unidades litoestratigráficas se clasifican por su jerarquía en grupo, formación, miembro y
+estrato. La Formación (Fm) es la unidad litoestratigráfica fundamental usada en la descripción e
+interpretación de la geología de una región, mapeable en superficie o en subsuelo. Como ejemplo se
+muestra la columna litoestratigráfica del área del sistema de Tandilia (Figura 3).
+
+
+
+
+                               Fig. 3: Grupo Sierras Bayas modificado de Gómez Peral (2008)
+                               y Cingolani (2011); Grupo La Providencia Arrouy (2015)
+
+
+
+
+       PERFIL GEOLÓGICO
+       En el mapa geológico se coloca una línea A-B, por ejemplo, para marcar la traza que se eligió para
+construir un perfil geológico (ver TP Perfil Geológico).
+       Las trazas de los perfiles deben ser lo más perpendiculares posible a las estructuras con el
+
+
+
+
+                                                                                                            8
+fin de que las medidas que se realicen, como, por ejemplo, los espesores de estratos y los rechazos de
+fallas, sean reales.
+
+
+
+
+       Para realizar un perfil geológico se deben seguir los siguientes pasos:
+
+
+       1)​     Se realiza un perfil topográfico del sitio donde se quiere hacer posteriormente el perfil
+geológico. Debe usarse la misma escala vertical que horizontal (sin exageración vertical).
+Normalmente se utiliza la misma escala del mapa.
+Se orienta la traza del perfil, es decir, se referencian sus dos extremos.
+
+
+
+
+                                                                                                           9
+        2)​     Se grafican los datos de las estructuras y rasgos geológicos principales sobre el perfil
+topográfico. Por ejemplo: una falla con inclinación de 45° SO y una superficie de discordancia.
+
+
+
+
+        3)​     Se marcan todos los contactos litológicos de las distintas rocas y se los lleva sobre la
+línea del perfil.
+
+
+
+
+        4)​     Se grafican los datos de inclinación de cada estrato. Para mayor claridad, primero se
+pueden representar las estructuras y la discordancia y, en otro paso, los contactos con sus inclinaciones.
+
+
+
+
+                                                                                                             10
+       5)​     Se agrega la simbología correspondiente para dibujar la litología según el tipo deroca y se
+completa la secuencia litológica en todo el perfil.
+
+
+
+
+       La columna estratigráfica es una representación gráfica de los diversos materiales que aparecen
+en el perfil, en el mismo orden en el que se han depositado, los más antiguos en la parte inferior y los
+más modernos en la parte superior, representando a escala los respectivos espesores reales.
+       En una columna también se representan las discontinuidades en la sedimentación, como
+discordancias, que aparecen en el mapa o en el perfil geológico, pero no se representan las posibles
+estructuras deformacionales de origen tectónico que hayan afectado a los materiales (fallas, pliegues).
+
+
+       Ejemplos de columnas estratigráficas:
+
+
+
+
+                                                                                                             11
+       Para realizar una columna estratigráfica se deben seguir los siguientes pasos y consideraciones:
+       Se traza una línea vertical a partir de la cual se irán representando los espesores de los estratos:
+en la base la roca más antigua y en el tope o techo de la columna la roca más moderna. Los espesores
+de los estratos deben respetar la escala.
+       Se vuelcan las litologías de cada estrato con la simbología correspondiente al tipo litológico que se
+indica en el mapa y/o perfil. Se representa la discordancia (si existe) y la nueva sucesión estratigráfica.
+
+
+       No se representan en la columna ni fallas ni pliegues
+
+
+       Cuando los espesores reales se desconocen al inicio o al final de la columna, se indican con
+forma de cuña irregular.
+
+
+
+
+                                                                                                      Espeso
+
+                                                                                                  r 1 cm = 15
+
+                                                                                                              m
+
+
+       Escala 1:1500
+
+
+
+
+                                                                                                                  12
+                                                                            Nombre y Número
+
+
+
+
+                           HISTORIA GEOLÓGICA DE LA ZONA CARTOGRAFIADA
+       Reconstruir la historia geológica de una región implica reconocer y ordenar en una escala de
+tiempo la sucesión de acontecimientos acaecidos en el sector de interés a lo largo de todo su pasado.
+Esta información puede ser obtenida a partir de la interpretación de mapas, perfiles y columnas
+estratigráficas.
+
+       Para establecer la cronología relativa entre los diferentes elementos y procesos, en primer lugar,
+se utilizan algunos de los principios fundamentales de la geología que, por su constancia y universalidad
+en espacio y tiempo, pueden ser tenidos como leyes naturales. Un ejemplo es el Principio de
+superposición de estratos, que establece que, en una secuencia no deformada de rocas sedimentarias,
+cada estrato es más antiguo que el que tiene por encima y más joven que el que tiene por debajo (Fig.
+4a). Además, se debe tener presente que las capas de sedimento se depositan en una posición
+horizontal (Principio de horizontalidad). Porlo tanto, cuando observamos estratos rocosos horizontales,
+deducimos en general que mantienen su horizontalidad original. Si están plegados o inclinados, se debe
+a que experimentaron un proceso de deformación posterior. Cuando una falla atraviesa un conjunto de
+rocas, podemos deducir que la falla es más joven que las rocas afectadas. Lo mismo se deduce cuando
+un cuerpo ígneo intruye aen otras rocas (Principio de relaciones de corte, Fig. 4b).
+
+
+
+                                                                                                            13
+                                                ​
+
+
+                                                              Fig. 4b: Principio de relaciones de corte, el
+       Fig. 4a: Principio de superposición de
+                                                       cuerpo ígneo F es posterior a la secuencia
+estratos (el más antiguo es A y el más moderno es
+                                                       sedimentaria (estratos: A, B, C, D y E).
+E).
+
+
+
+
+       Para enunciar la síntesis geológica, la forma más correcta es describir adecuadamente cada uno
+de los eventos geológicos acaecidos, desde el más antiguo hasta el más moderno. En ella deberá quedar
+recogido todo aquello que pueda ser deducido de maneraobjetiva a partir de la observación y análisis de
+la totalidad de los datos del mapa geológico, de los perfiles geológicos y de la columna estratigráfica
+elaborada.
+       En la enumeración de los procesos que definen la historia geológica de una zona, se considera la
+secuencia cronológica de la sedimentación de materiales, la intrusión de rocas ígneas plutónicas, las
+manifestaciones volcánicas y la presencia de rocas metamórficas.
+       También se deben considerar procesos de plegamiento o fallamiento que pueden estar
+relacionados con grandes procesos tectónicos como las orogenias (procesos regionales de formación de
+cadenas montañosas). Asimismo, se deben considerar los procesos erosivos o de no sedimentación de
+materiales relacionados con superficies de discordancia.
+
+
+       BIBLIOGRAFÍA
+       -Geología Cartográfica.1981. Martínez Álvarez J.
+       -Página Web SEGEMAR - Servicio Geológico Minero Argentino
+
+
+
+
+                                                                                                              14
+                       Actividades optativas para realizar antes de la clase.
+
+A fin de repasar contenidos teóricos y prácticos de Mapa y perfiles topográficos, vistos en Introducción a
+la Geología, se anexan las siguientes actividades prácticas, a realizarse a partir de la imagen satelital
+brindada (ANEXO 1)
+
+
+        1)​ Calcular la escala numérica de la imagen satelital.
+
+        2)​ Calcular la distancia entre el punto de muestreo CB1 yCB2.
+
+        3)​ Calcularla pendiente numérica, porcentual y angular entre el punto C° BAYO de cota
+            3045 msnm y el punto CB12.
+
+        4)​ Definir la equidistancia del mapa a partir de las curvas de nivel.
+
+
+
+
+                                                                                                             15
+                                           TRABAJO PRÁCTICO N.º 5
+                                              MAPA GEOLÓGICO
+       Contenidos
+
+       Mapa Geológico: Concepto. Metodología de trabajo para la confección de un mapa geológico.
+Interpretación.
+Perfil Geológico: Concepto. Construcción de un perfil geológico. Interpretación. Identificación de depósitos
+sedimentarios.
+       Objetivos
+
+Integrar información petrológica y estructural a través de la confección de mapas y perfiles geológicos.
+Introducirse en la utilización de fotografías aéreas, habituales en los estudios regionales de las Ciencias
+Naturales. Utilizar razonamientos geológicos básicos para describir las características de un área
+problema.
+
+       Actividad 1: GEOLOGÍA DEL ÁREA DEL CERRO BAYO, SALTA
+
+A partir de la imagen Google Earth Pro del área en cuestión (ANEXO 1), el mapa topográfico, la ubicación
+y caracterización de las muestras, y la información estructural recogida en el campo, registrada en la
+libreta de campo (ANEXO 2), se propone:
+1)​ CONFECCIONAR UN MAPA GEOLÓGICO
+   a)​ Describir y clasificar las rocas que se disponen en las mesadas, correspondiente al Cerro Bayo y
+       sus alrededores e identificarlas en el mapa geológico.
+   b)​ Reconocer en la imagen satelital los contactos entre diferentes rocas visibles, de acuerdo a sus
+       colores y texturas, complementando el reconocimiento con la información obtenida de las muestras
+       anteriormente descriptas y su ubicación.
+   c)​ Marcar sobre un papel de calcar los contactos o límites reconocidos entre las diferentes litologías.
+   d)​ Diferenciar con colores o rastras las distintas litologías reconocidas. Generar las referencias
+       correspondientes. ¡ATENCIÓN! no confundir los contactos litológicos con curvas de nivel.
+   e)​ Volcar sobre el mapa la información de rumbo e inclinación correspondiente a cada muestra (ver
+       libreta).
+   f)​ Analizar la presencia de estructuras (pliegues y/o fallas) de acuerdo a las inclinaciones de las
+       capas y los contactos litológicos. De existir, trazar su disposición en el mapa con la simbología
+       correspondiente.
+   g)​ Completar el mapa con toda la simbología correspondiente.
+
+
+   2)​ CONFECCIONAR UN INFORME que describa las principales características geológicas de la
+       zona. Describir las rocas, las estructuras y la manera en que se fueron generando estos rasgos.
+
+
+       Guía para el informe:
+
+                                                                                                               16
+¿Qué rocas se encuentran representadas? ¿Cómo fueron depositados los sedimentos? ¿Cómo se
+encuentran en la actualidad? ¿Qué les sucedió? ¿Cómo es el contacto actual entre el basamento
+(roca que aflora en el sector oriental) y los depósitos sedimentarios? ¿Qué pudo suceder? ¿Qué
+tipos de rocas sedimentarias se reconocen? ¿Qué procesos las formaron?
+¿El drenaje de la zona (ríos/arroyos) está controlado por algún factor? ¿Puede ser un factor
+geológico? ¿Cuáles son las rocas más fácilmente erosionables? Entre otras cuestiones.
+
+
+Actividad 2: GENERAR UN PERFIL GEOLÓGICO
+-Generar un perfil en dirección E-O de la zona de estudio utilizando la misma escala del mapa.
+Asegurarse de que corte transversalmente el eje del pliegue.
+
+
+
+
+                                                                                             17
+ANEXO 1: IMAGEN SATELITAL
+
+
+
+
+                            18
+                              ANEXO 2: LIBRETA DE CAMPO
+   Anotaciones en la libreta de campo sobre el levantamiento geológico del Cerro Bayo
+
+
+ Lindo día!!! Fresquito!!!​                                              25 de marzo??
+ En el sector este del Río Salado tomamos dos muestras la CB1 y CB2 distante unos dos 2km; mientras
+ que en la margen oeste del río sacamos otras dos muestras CB3 y CB4 (a unos mil metros una de otra).
+ CB1: rumbo N15°E inclinación 60° oeste CB2:
+ N13°E/parecido a CB1 cerca de 60°O
+
+
+ Las muestras CB3 y CB4 las sacamos del mismo afloramiento, es un paquete bien claro, carbonático
+ (reacciona con el escaso ácido clorhídrico que me quedó de la campaáa anterior). Ambas muestras siguen
+ inclinando hacia el oeste cerca de 62° y el rumbo de la CB3 es N10°E y la CB4 N12°E
+
+  Vamos a caminar un poco hacia el norte pues en la imagen parece que los estratos desaparecen un poco y
+  queremos asegurarnos bien que aflora por allá!!! Si tal cual; lo que veíamos en la imagen; aparecen
+  nuevamente los estratos calcáreos. Tomamos la muestra CB5 y Estebán me pasa su rumbo e inclinación
+  (N3°O/59°O)
+  El terreno es súper irregular y empinado!!! venimos subiendo bastante y estamos agotados!!!
+  Descansamos un rato en este punto (CB6) mientras nos hidratamos y hacemos las descripciones. bo e
+inclinación (viene igual que las anteriores N2° aproximadamente hacia el oeste y siguen inclinando
+alrededor de los 59-60° al oeste), vamos a mirar bien las estructuras sedimentaras que son un
+  montón (voy a tomar fotos para no perdernos ningún detalle), pongo la piqueta de escala y en otras la
+  lapicera.
+
+ Acabamos de llegar al punto de la muestra CB7 y cambió el sentido de inclinación de los estratos!!! Ahora
+ inclinan hacia el este. (CB7 litológicamente es igual que CB6 el rumbo es parecido pero inclinan 45° hacia
+ el este)
+ Llegamos al C° Bayo!! Unas lindas fotos desde acá arriba (espero sea lo más alto por el día de hoy).
+ Esteban saca la muestra CB8 y la describe hiper detallada en su libreta; así que sólo pongo que
+ litológicamente es igual a (CB3, CB4 y CB5) y después se la pido
+ CB8: N3°O/45°E
+ CB9: NS/46°E datos de Esteban
+ Vamos cuesta abajo, llegando al Río /aslaguala tomamos la muestra CB10, CB11 y CB12 CB10:
+ N4°E/parecido a CB8 cerca de 47°E
+ CB11: N2°E/47°E
+ CB12 y CB13: igual CB11.
+                                      En el contacto de las rocas al Este y el paquete sedimentario
+                                      (entre CB13 y CB14) se mide un plano que inclina 35° al este.
+
+
+ Las rocas de los alrededores del C° Carancho Huasi (CB14, CB15, cB16 aunque está un poquito más
+ alejado) en la Hoja Geológica Metán del Servicio Geológico Minero Argentino (Segemar) fueron datadas
+ por Rb-Sr y les da 542,0 ±1,0 millones de aáos o sea cerca del límite Neoproterozoico-Cámbrico inferior.
+ (Mucho más antiguas que todas las rocas que vimos, porque tenían varios fósiles de aves y mamiferos)
+
+
+
+
+                                                                                                              19
+20
+21
+

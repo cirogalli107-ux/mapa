@@ -1,0 +1,390 @@
+    FACULTAD DE CIENCIAS NATURALES Y MUSEO
+       UNIVERSIDAD NACIONAL DE LA PLATA
+
+
+
+
+FUNDAMENTOS DE GEOLOGÍA
+     CUATRIMESTRAL
+
+
+
+GUÍA DE TRABAJOS PRÁCTICOS
+
+
+
+
+  GEOLOGÍA ESTRUCTURAL
+                                     GEOLOGÍA ESTRUCTURAL
+
+
+La geología estructural es la rama de la geología que se ocupa del estudio de los movimientos y las
+deformaciones de las rocas de la corteza terrestre, producidos por fuerzas internas de la Tierra o
+fuerzas tectónicas. Éstas dan como resultado la formación de pliegues, fallas y diaclasas. Las fuerzas
+pueden ser principalmente de 3 tipos:
+-Tensionales: actúan sobre una misma recta en sentidos opuestos. Tienden a estirar y a dividir a los
+cuerpos (Fig. 1).
+-Compresivas: actúan sobre una misma recta, pero apuntan una a la otra, tendiendo a comprimir a los
+cuerpos (Fig. 2).
+-De cupla o cizalla: consiste en un sistema de 2 fuerzas iguales, que actúan sobre un mismo plano en
+sentidos opuestos, pero no a lo largo de la misma recta. Tienden a causar distorsión en los cuerpos
+(Fig. 3).
+
+
+
+
+El efecto de estas fuerzas dirigidas produce una deformación de las rocas, generalmente a través de
+3 etapas. La primera es la de deformación elástica, donde cesado el esfuerzo el cuerpo vuelve a su
+forma original. Si se supera el límite de elasticidad la deformación pasa a ser plástica y el cuerpo no
+retorna a su forma original o lo hace sólo parcialmente. Las estructuras generadas por este tipo de
+deformación son llamadas pliegues. Una vez superado el límite de plasticidad sobreviene la ruptura,
+con formación de diaclasas y fallas.
+Siempre se debe tener en cuenta el tipo de roca sujeta a esfuerzos. En rocas competentes,
+rígidas o frágiles, como granitos, cuarcitas, etc., se llega a la ruptura casi sin ningún intervalo previo
+de deformación plástica. Por el contrario, en rocas incompetentes, plásticas o dúctiles, como lutitas,
+calizas, etc., superado el límite elástico, sigue un amplio intervalo de deformación plástica antes de
+llegar a la ruptura.
+Además del tipo de roca, hay que considerar otros factores que actúan como elementos de control,
+condicionando el tipo de deformación, como la temperatura y presión, la presencia de fluidos y el
+tiempo. De esos factores, los dos primeros aumentan en profundidad, por lo que rocas competentes
+en niveles someros de la corteza, se tornan incompetentes a profundidad de algunos miles de metros.
+Los fluidos favorecen la plasticidad. Además, debe tenerse en cuenta que los procesos de deformación
+no son instantáneos sino, al contrario, requieren largos períodos de tiempo.
+
+
+                                               PLIEGUES
+
+Los pliegues son ondulaciones en las rocas, producidas por efecto de fuerzas compresivas que causan
+una deformación plástica.
+El plegamiento se manifiesta en todas las rocas y principalmente en rocas sedimentarias y
+metamórficas. El tamaño de estas estructuras varía desde micropliegues de pocos centímetros de
+amplitud hasta pliegues de varios kilómetros de extensión.
+Un pliegue completo se compone de un anticlinal y un sinclinal.
+
+
+Anticlinal: es la parte del pliegue convexa hacia arriba. Encierra en su núcleo las rocas más antiguas
+del conjunto plegado.
+Sinclinal: es la parte convexa hacia abajo, que encierra en su núcleo a los estratos más nuevos del
+conjunto plegado.
+
+
+
+
+Partes de un pliegue:
+
+
+Flanco, ala o limbo: es el sector que une el anticlinal con el sinclinal.
+
+Plano axial: es el plano que divide al pliegue en dos partes simétricas. También se lo puede
+denominar superficie axial ya que a veces constituye una superficie curva.
+
+Eje del pliegue: es la línea generada por la intersección del plano axial con la superficie plegada.
+Existen tantos ejes como estratos plegados.
+
+Charnela: es el punto de máxima curvatura del pliegue; habrá una por estrato.
+
+Cresta: es el punto más alto del anticlinal. En pliegues simétricos coincide con la charnela. Cada
+estrato del pliegue tiene su cresta.
+
+Seno o valle: es el punto más bajo del sinclinal. También existirá uno por cada estrato plegado.
+Clasificación de pliegues
+Si bien existen diversas clasificaciones basadas en la geometría y disposición espacial de los
+pliegues, para el desarrollo de los trabajos prácticos adoptaremos sólo las siguientes:
+
+
+1-             De acuerdo al ángulo formado entre el plano o superficie axial y la superficie
+envolvente, siendo esta última una superficie imaginaria que conecta las crestas y los senos de una
+población de pliegues. En base a ello, un pliegue puede ser:
+Simétrico: si dicho ángulo es de 90°.
+Asimétrico: si difiere de 90°
+
+
+
+
+2-            Según el valor del ángulo interflanco se puede clasificar un pliegue de acuerdo a su
+apertura. Ángulo interflanco es el ángulo formado entre dos flancos adyacentes, medido en un plano
+perpendicular a ellos.
+
+
+Según otras clasificaciones, los pliegues pueden ser:
+Volcados: ambos flancos inclinan en igual sentido. Uno de los flancos está invertido.
+Acostado o recumbente: cuando el plano axial es prácticamente horizontal. Uno de los flancos está
+invertido.
+Chevrón o Cabrío: cuando las charnelas son angulosas.
+Buzante: cuando el eje del pliegue está inclinado.
+
+
+
+                                       FALLAS Y DIACLASAS
+
+
+Al ser sometidos a esfuerzos, los materiales frágiles de la corteza terrestre pueden sufrir fractura o
+rotura en bloques. Si se produce desplazamiento de ambos bloques a lo largo de una superficie de
+fractura se forma una falla. Si hay rotura, pero los bloques no llegan a desplazarse paralelamente a
+dicho plano, se produce una diaclasa.
+
+
+
+
+Las fallas son rupturas en las rocas a través de las cuales los bloques opuestos se han movido uno en
+relación al otro. La característica principal es que el movimiento es paralelo al plano o superficie de
+falla.
+El movimiento se dice que es “relativo”, ya que no siempre es posible determinar cuál es el bloque que
+ascendió y cuál es el que descendió, o si ambos descendieron o ascendieron, pero uno más que el
+otro.
+
+
+Partes de una falla
+
+Además del plano de falla se distingue el techo y el piso;
+el primero es el bloque que se encuentra “apoyado” o
+sobre el plano de falla y el segundo es el que se encuentra
+por debajo del mismo.
+Esquemáticamente se las representa como un plano, pero
+generalmente son zonas donde
+intervienen numerosos planos, caracterizándose además
+por la
+presencia de rocas con alto grado de deformación y molienda, como las brechas de falla, milonitas,
+cataclasitas (rocas metamórficas). En las rocas afectadas puede observarse, además, espejos de
+fricción o presencia de estrías.
+El tamaño de estas estructuras varía desde pocos centímetros de extensión y desplazamiento hasta
+grandes fracturas de centenares de kilómetros de largo y centenares de metros de desplazamiento.
+
+Rechazo y desplazamiento
+
+Estas son medidas del movimiento relativo que ha sufrido un bloque con respecto al otro a lo largo de
+la falla.
+Los rechazos se miden en un plano vertical perpendicular a la línea de rumbo5 de la falla, sobre las
+componentes vertical y horizontal del movimiento.
+Para determinar los rechazos se elige una capa guía y se localizan dos puntos, de un lado y otro del
+plano de falla, que hayan estado unidos antes de producirse el desplazamiento (techo con techo o
+base con base de la capa guía). Se construye un triángulo imaginario y la distancia horizontal entre
+dichos puntos será el RH y la distancia vertical será el RV.
+
+
+
+
+Los desplazamientos se utilizan para medir el movimiento relativo de los bloques techo y piso, pero
+se miden directamente sobre la superficie de la falla.
+
+
+Clasificación de fallas
+De acuerdo al movimiento del techo respecto al piso, las fallas pueden ser:
+Directas o Normales: cuando el techo desciende relativamente con respecto al piso. Este tipo de falla
+se produce por efecto de fuerzas tensionales e indican un alargamiento de la corteza terrestre. En
+ocasiones la fuerza responsable de estas fallas es la de gravedad.
+Inversas: son aquellas en las cuales el techo asciende relativamente con respecto al piso. Se producen
+por efecto de fuerzas compresivas e indican un acortamiento de la corteza.
+De desplazamiento de rumbo: en éstas los bloques no ascienden ni descienden, sino que se
+desplazan lateralmente, a lo largo del rumbo de la falla. El plano de falla puede ser inclinado o vertical.
+Un tipo particular de fallas de desplazamiento de rumbo son las fallas transformantes, que desplazan
+segmentos de dorsales oceánicas (bordes divergentes o constructivos de placas).
+Las diaclasas son planos o superficies de fractura a lo largo de las cuales no hubo movimiento
+paralelo a dicho plano o superficie (si existiera este tipo de movimiento, deberían clasificarse como
+fallas). El único movimiento que puede haber es perpendicular a la superficie de la diaclasa,
+produciéndose una fractura abierta.
+Las diaclasas pueden tener cualquier orientación en el espacio, es decir pueden ser horizontales,
+verticales o inclinadas. Su tamaño puede variar entre pocos metros y centenares de metros.
+Raramente se encuentran aisladas, por lo común forman juegos o sistemas, a veces separadas entre
+sí por cientos de metros, pero en otros casos por pocos centímetros.
+
+
+Diferentes tipos de diaclasas. Arriba (centro y derecha) disyunción columnar en rocas
+volcánicas, producidas por enfriamiento y consecuentes fuerzas tensionales.
+
+
+
+
+Para ubicar la posición de estructuras en el espacio (fallas, diaclasas, flancos de pliegues, ejes, etc) y
+poder volcar la información en mapas y perfiles geológicos es necesario tomar medidas y determinar
+ángulos. Los ángulos pueden ser horizontales o verticales. La brújula geológica, cuyo uso se verá más
+adelante, permite medir tanto ángulos horizontales como verticales. Se agrega una figura en la página.
+Ángulos horizontales
+
+
+Rumbo: es el ángulo medido entre el norte o sur magnético y una línea, llamada línea de rumbo,
+generada por la intersección de la estructura con el plano horizontal. Se mide por cuadrantes a partir
+del norte o del sur, hacia el este o el oeste, y su valor queda comprendido
+entre 00 y 900. Por ejemplo, N 400/E es equivalente a S/400 O; o N 200/O, equivalente a S 200/E. En la
+figura siguiente se ofrecen algunos ejemplos.
+
+
+
+
+Azimut: al igual que el rumbo permite medir la orientación en el plano horizontal. Su valor se toma
+siempre a partir del norte magnético en sentido horario, y queda expresado entre 0° y 360°. Su notación
+puede incluir o no al norte, por ejemplo, N135° o 135° (ya que siempre se mide desde el norte). Un
+rumbo N 450/ E es igual a azimut 450; o rumbo S 300/O es igual a azimut 2100.
+
+
+Ángulos verticales (Inclinación y Buzamiento)
+
+Inclinación: Es el ángulo medido entre una superficie horizontal y un plano inclinado (la estructura a
+medir). Se mide en un plano vertical perpendicularmente al rumbo.
+Por otra parte, la dirección de inclinación indica hacia donde “se hunde” el plano. Por ejemplo, un plano
+que tiene rumbo norte-sur e inclina 450 (ángulo entre el plano horizontal y la estructura a medir) puede
+inclinar (“hundirse”) hacia el este o hacia el oeste.
+Buzamiento: Es el ángulo medido entre una línea inclinada, como por ejemplo el eje de un pliegue y
+un plano horizontal. Se mide en un plano vertical que contenga a la línea.
+
+
+
+
+Determinación de espesores
+Cuando se estudian y mapean estructuras geológicas también es importante determinar el espesor de
+las diferentes unidades de roca, por ejemplo, estratos, secuencias de estratos, coladas de rocas
+volcánicas, etc. Se debe diferenciar entre espesor real, espesor aparente y ancho de afloramiento
+Espesor real: es la medida perpendicular entre techo y piso de un estrato, colada, etc. Se mide en
+un plano vertical, perpendicular al rumbo.
+
+
+Espesor aparente: es el espesor determinado en cualquier dirección diferente a la del espesor real.
+El espesor aparente siempre es mayor que el espesor real.
+
+
+Se llama ancho de afloramiento al espesor de un estrato, colada, etc. que se observa sobre la superficie
+
+
+
+
+del terreno. Es un espesor aparente, excepto que la capa o estrato esté en posición vertical, en cuyo
+caso estaríamos en presencia del espesor real.
+                                       TRABAJO PRÁCTICO Nº 6
+
+Contenidos
+
+
+Geología estructural. Representación gráfica de fallas y pliegues. Identificación de las diferentes
+varidades. Rumbo e inclinación. Rechazos. Espesor real y aparente.
+
+
+Objetivos
+-          Resolución de ejercicios mediante el análisis de la disposición espacial de las rocas luego
+de haber sido afectadas por fuerzas compresivas o tensionales.
+-          Observación y comprensión de diagramas tridimensionales.
+-          Comprensión de simbologías o rastras.
+-          Medición de orientaciones (expresadas en valores angulares de rumbo por cuadrante o
+azimut) y de inclinaciones.
+-          Medición de rechazos horizontal y vertical y de espesores real y aparente de acuerdo a
+escalas.
+
+
+Actividades
+Reconocimiento de fallas y pliegues a partir de la observación de gráficos tridimensionales (block
+diagrama) en los que se representa la disposición espacial de las rocas luego de ser afectadas por
+distintos procesos de deformación.
+Cada tipo de roca está representada por una rastra que la identifica. Los nombres propios (areniscas,
+calizas, brechas, etc.) corresponden a diferentes rocas sedimentarias.
+
+
+
+
+Simbología de estructuras geológicas
+Ejercicio 1
+
+
+Los gráficos A y B representan dos sectores de la corteza donde se encuentran
+diferenciados los distintos tipos litológicos (rocas) mediante distintas rastras. La sucesión
+de rocas ha sido afectada por fallamiento. En la cara superior del block diagrama se
+representa una vista en planta (mapa); mientras la porción frontal representa un corte
+
+
+
+
+vertical y perpendicular al rumbo de la falla (perfil).
+
+
+Observe, complete y responda:
+   a)    ¿Cuál es el estrato más antiguo? ¿y el más nuevo? Construya en un block
+diagrama el mismo sector de la corteza antes de haber sido afectado por fallamiento.
+    b)   En ambos diagramas ¿Qué bloque corresponde al piso y cuál al techo de la
+falla?
+   c)    Represente con una flecha la dirección del movimiento relativo de cada bloque a
+ambos lados de los planos de falla, indicando qué bloque ascendió y cuál descendió.
+   d)    De acuerdo a la posición del techo y del piso, diga qué tipo de falla corresponde
+a lo graficado en A y en B.
+   e)    En ambos gráficos ¿Qué orientación (azimut) tiene el plano de falla considerando
+que la superficie del terreno es horizontal?
+   f)     En ambos diagramas, conforme el dato de escala calcule el rechazo horizontal y
+el vertical, expresándolos en metros. Ante la falta de impresora, la cara frontal en ambos
+gráficos tiene 5,5 cm por 3 cm.
+   g)     Sobre la base del tipo de falla reconocida en los diagramas A y B, cite el tipo de
+fuerza generadora de cada una.
+   h)     ¿Cuál es el espesor real del estrato de calizas del gráfico A?
+   i)     ¿A qué se deberá la diferencia en el espesor del conglomerado a ambos lados
+del plano de falla?
+
+
+Ejercicio 2
+   a)    ¿Qué tipo de falla es la indicada como A? Agregue las flechas que indican el
+movimiento relativo de los bloques.
+   b)    ¿Qué tipo de falla es la indicada como B? Agregue las flechas que indican el
+movimiento relativo de los bloques.
+   c)    ¿Qué falla ocurrió primero y por qué?
+
+
+
+
+Ejercicio 3
+
+En los gráficos siguientes se pueden observar las litologías expuestas en la superficie del
+terreno con sus rastras correspondientes y dos símbolos que indican las estructuras
+presentes.
+
+a)                                anticlinal ←⎥ → y b) sinclinal →⎥ ←
+Con estos datos completar los gráficos en sus caras frontal y lateral y definir el tipo de
+estructura geológica. En el gráfico 2, cada unidad de roca inclina 45º.
+Ejercicio 4
+Los gráficos C y D, al igual que los anteriores, representan dos sectores de la corteza,
+pero
+en estos casos las unidades de roca no se disponen horizontalmente, sino que se
+encuentran inclinadas.
+
+
+
+
+Observe, complete y responda:
+
+  a)     Construya en un block diagrama el mismo sector de la corteza antes de haber sido
+
+afectado por fallamiento.
+
+  b)     En ambos diagramas ¿Qué bloque corresponde al piso y cuál al techo de la falla?
+
+  c)     Represente con flechas las direcciones de movimiento relativo de los bloques a
+
+ambos lados del plano de falla, indicando cuál bloque ascendió y cuál descendió.
+
+  d)     De acuerdo a la posición del techo y piso, diga a qué tipo de falla corresponde lo
+
+graficado en C y en D.
+
+  e)     En ambos diagramas, conforme el dato de escala, y en el plano frontal, determine
+
+los rechazos (horizontal, vertical). Ante la falta de impresora, la cara frontal en ambos
+
+gráficos tiene 5,5 cm por 2,5 cm.
+
+  f)     En el caso (D) la arenisca presenta en la cara frontal del diagrama un espesor
+
+determinado, en tanto que en la cara correspondiente a la superficie del terreno su espesor
+
+es diferente. ¿Cuál es el espesor real? ¿Cuál es el espesor aparente? ¿A qué se debe la
+
+variación de su valor?
+Ejercicio 5
+Completar el gráfico dibujando la unidad de roca en el bloque izquierdo, teniendo en cuenta
+que el sector fue afectado por fuerzas tensionales. Usar flechas para indicar el movimiento
+relativo de los bloques, señale cuál corresponde al techo y cuál al piso.
+
+
+
+
+Ejercicio 6
+
+
+Grafique en perfil un pliegue volcado, indicando sus partes (flanco, plano axial, eje,
+charnela, cresta y seno). La secuencia sedimentaria debe contener 4 estratos de 5 metros
+de espesor cada uno (escala 1: 500). El más antiguo es de areniscas y el más nuevo de
+calizas. ¿De qué rocas son los otros 2 estratos según su gráfico?
+

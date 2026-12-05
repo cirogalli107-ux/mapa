@@ -1,0 +1,323 @@
+     FACULTAD DE CIENCIAS NATURALES Y MUSEO
+
+        UNIVERSIDAD NACIONAL DE LA PLATA
+
+
+
+
+FUNDAMENTOS DE GEOLOGÍA
+      CUATRIMESTRAL
+
+
+
+GUÍA DE TRABAJOS PRÁCTICOS
+
+
+
+
+    PERFIL GEOLÓGICO
+             FUNDAMENTOS DE GEOLOGÍA PERFIL GEOLÓGICO
+
+Se recomienda repasar contenidos teóricos y prácticos de Mapa y perfiles topográficos de
+Introducción a la Geología como también realizar las actividades del trabajo práctico de Mapa
+Geológico.
+
+
+Una vez confeccionado el mapa geológico de una región dada se pueden realizar uno o más
+perfiles geológicos para poder interpretar cómo continúan las distintas rocas y estructuras en el
+subsuelo o simplemente con fines descriptivos generales.
+
+Un perfil geológico es un perfil topográfico (a escala natural) en el cual se incorporan trazos que
+muestran la disposición de los contactos entre las diferentes rocas mapeadas, así como la
+disposición en profundidad de las fallas y pliegues. Es decir, un perfil geológico es la interpretación
+de la información geológica de una zona, representada en un corte o sección vertical.
+
+En el mapa geológico se coloca una línea A-B, por ejemplo, para marcar la traza que se eligió para
+construir un perfil geológico (Ver TP Mapa Geológico EJEMPLO HOJA GEOLÓGICA). De haber
+más áreas de interés se realizarán más perfiles geológicos. Éstos estarán indicados con otras líneas
+que se llamarán con letras consecutivas: C-D, E-F, etc.
+
+Las trazas de los perfiles deben ser lo más perpendiculares posible a las estructuras con el fin de
+que las medidas que se realicen, como por ejemplo los espesores de estratos y los rechazos de
+fallas, sean los reales.
+                                   Cátedra de Fundamentos de Geología
+
+
+
+
+Para realizar un perfil geológico se deben seguir los siguientes pasos:
+1)        Realizar un perfil topográfico del sitio donde se quiere hacer posteriormente el perfil
+geológico. Debe usarse la misma escala vertical que horizontal (no exagerado). Normalmente
+se utiliza la misma escala del mapa.
+
+Orientar la traza del perfil, es decir, referenciar sus dos extremos.
+
+
+
+
+2)      Se grafican los datos de las estructuras y rasgos geológicos principales sobre el perfil
+topográfico. Ejemplo: una falla con Inclinación 45º SO y una superficie de discordancia.
+
+
+
+
+3)        Se marcan todos los contactos litológicos de las distintas rocas y se los lleva sobre la línea
+
+del perfil.
+                                 Cátedra de Fundamentos de Geología
+
+
+4)      Se grafican los datos de inclinación de cada estrato. Para que quede bien claro, primero
+se pueden poner las estructuras y la discordancia y en otro paso los contactos con las inclinaciones.
+
+
+
+5)      Se agrega la simbología correspondiente para dibujar la litología según el tipo de roca y se
+completa la secuencia litológica en todo el perfil.
+
+
+
+
+   COLUMNA ESTRATIGRÁFICA
+
+   La columna estratigráfica es una representación gráfica de los diversos materiales que aparecen
+en el perfil, en el mismo orden en el que se han depositado, los más antiguos en la parte inferior y
+los más modernos en la parte superior, representando a escala los respectivos espesores reales.
+
+    En una columna también se representan las discontinuidades en la sedimentación, como
+discordancias, que aparecen en el mapa o en el perfil geológico, pero no se representan las posibles
+estructuras deformacionales de origen tectónico que han podido sufrir los materiales (fallas,
+pliegues).
+
+Ejemplos de columnas estratigráficas:
+                                 Cátedra de Fundamentos de Geología
+
+
+   Para realizar una columna estratigráfica se deben seguir los siguientes pasos y consideraciones:
+
+   Trazar una línea vertical a partir de la cual se irán representado los espesores de los estratos:
+en la base la roca más antigua y en el tope o techo de la columna la roca más moderna. Los
+espesores de los estratos deben respetar la escala.
+
+   Se vuelcan las litologías de cada estrato con la simbología correspondiente al tipo litológico que
+se indica en el mapa y/o perfil. Se representa la discordancia (si existe) y la nueva sucesión
+estratigráfica.
+
+                     No se representan en la columna ni fallas ni pliegues
+
+Cuando los espesores reales se desconocen al inicio o al final de la columna se indican con forma
+de cuña irregular.
+
+
+
+
+   HISTORIA GEOLÓGICA DE LA ZONA CARTOGRAFIADA
+
+   Reconstruir la historia geológica de una región implica reconocer y ordenar en una escala de
+tiempo la sucesión de acontecimientos acaecidos en el sector de interés a lo largo de todo su
+pasado. Esta información puede ser obtenida a partir de la interpretación de mapas, perfiles y
+columnas estratigráficas.
+
+   Para establecer la cronología relativa entre los diferentes elementos y procesos primeramente
+se utilizan algunos de los principios fundamentales de la geología que, por su constancia y
+universalidad en espacio y tiempo, pueden ser tenidos como Leyes Naturales. Un ejemplo es el
+Principio de Superposición de estratos, que establece que: en una secuencia no deformada de rocas
+sedimentarias, cada estrato es más antiguo que el que tiene por encima y más joven que el que
+tiene por debajo (fig. I). Además, se debe tener presente que las capas de sedimento se depositan
+en una posición horizontal (Principio de horizontalidad). Por lo tanto, cuando observamos estratos
+rocosos horizontales, deducimos en general que mantienen su horizontalidad original. Si están
+                                 Cátedra de Fundamentos de Geología
+
+
+plegados o inclinados, se debe a que experimentaron un proceso de deformación posterior. Cuando
+una falla atraviesa un conjunto de rocas podemos deducir que la falla es más joven que las rocas
+afectadas. Lo mismo se deduce cuando un cuerpo ígneo intruye a otras rocas (Principio de
+relaciones de corte, fig. II).
+
+   Para enunciar la síntesis geológica la forma más correcta es describir adecuadamente cada uno
+de los eventos geológicos acaecidos, desde el más antiguo hasta el más moderno. En la misma
+deberá quedar recogido todo aquello que pueda ser deducido de manera objetiva a partir de la
+observación y análisis de la totalidad de los datos del mapa geológico, de los perfiles geológicos y
+de la columna estratigráfica elaborada.
+
+
+
+
+   En la enumeración de los procesos que definen la historia geológica de una zona se considera
+la secuencia cronológica de la sedimentación de materiales, la intrusión de rocas ígneas plutónicas,
+las manifestaciones volcánicas y la presencia de rocas metamórficas.
+
+   También se deben considerar procesos de plegamiento o fallamiento que pueden estar
+relacionados con grandes procesos tectónicos como orogenias (procesos regionales de formación
+de cadenas montañosas). Asimismo, los procesos erosivos o de no sedimentación de materiales
+relacionados con superficies de discordancia.
+
+   Un concepto muy importante a tener en cuenta en mapas y perfiles geológicos es el de
+discordancia.
+
+En una sucesión estratigráfica se suele encontrar una serie de estratos que se han depositado, uno
+después de otro, esencialmente sin interrupción; decimos entonces que los estratos son
+concordantes. Sin embargo, las sucesiones también pueden involucrar superficies que demuestran
+la interrupción de los procesos de sedimentación. Éstas son denominadas discordancias y consisten
+en superficies de erosión o de no depositación que separan un conjunto de rocas más antiguo de
+otro más moderno, mediando entre ambos un hiatus. El hiatus es un período de tiempo
+relativamente extenso que no está representado en la sucesión de rocas, ya sea porque durante el
+mismo no hubo sedimentación o porque, si la hubo, los depósitos fueron posteriormente
+                                Cátedra de Fundamentos de Geología
+
+
+erosionados. Una discordancia pone en evidencia procesos tectónicos de levantamiento y
+subsidencia. Cronológicamente involucra un levantamiento, consecuente erosión, luego
+subsidencia y nueva sedimentación.
+
+Hay dos tipos de discordancia: Erosiva y AngularLa discordancia erosiva es una superficie que
+representa un período de erosión o no depositación, en donde los estratos situados por encima y
+por debajo de la misma son esencialmente paralelos. Los estratos más antiguos sufrieron
+levantamiento en bloque manteniendo su horizontalidad original. Con el levantamiento del terreno
+fueron erosionados, luego se produce una subsidencia que habilita un nuevo período
+sedimentación.
+
+
+
+
+                 δ erosiva
+
+La discordancia angular tiene como característica que las rocas que están por debajo de ella han
+sido deformadas, por lo que se presentan inclinadas o plegadas, a diferencia de las que están por
+encima, que reposan en forma de estratos horizontales paralelos a la superficie de la discordancia.
+En este caso, se produjo un período de deformación (pliegue o inclinación) y levantamiento,
+consecuente erosión, subsidencia y nueva depositación.
+
+
+
+
+Denominamos no concordancia (o Inconformidad) a la superficie de erosión en la que las rocas
+infrayacentes son ígneas o metamórficas (basamento cristalino) notablemente más antiguas que
+las suprayacentes (materiales sedimentarios más modernos). Las rocas ígneo metamórficas se
+producen a grandes profundidades, por lo tanto las inconformidades representan grandes
+levantamientos tectónicos que permiten que el basamento sea expuesto en superficie. Esto
+demuestra un proceso de erosión muy importante (denudación). Posteriormente se registra
+subsidencia y se habilita una nueva sedimentación.
+                                   Cátedra de Fundamentos de Geología
+
+
+
+                          TRABAJO PRÁCTICO - PERFIL GEOLÓGICO
+
+Contenidos
+
+Mapa Geológico: Concepto. Metodología de trabajo para la confección de mapas geológicos.
+
+Interpretación. Perfil Geológico: Concepto. Construcción de perfiles geológicos. Interpretación.
+
+
+
+Objetivos
+
+Integrar información petrológica (rocas), estructural y geomorfológica (formas del terreno) a través
+de la confección de mapas y perfiles geológicos. Introducirse en la utilización de fotografías aéreas,
+habituales en los estudios regionales de las Ciencias Naturales. Utilizar razonamientos geológicos
+básicos para describir las características de un área problema e interpretar su historia geológica.
+
+
+
+Actividades
+
+
+     Para los siguientes ejercicios:
+
+
+1)           Realizá los perfiles geológicos y construí las columnas estratigráficas. La técnica para
+realizar los perfiles la podés ver en https://www.youtube.com/watch?v=KqEWB5c8nEs
+
+
+
+2)         Describí en forma cronológicamente ordenada cada uno de los eventos geológicos
+que tuvieron lugar en la región.
+
+
+
+3)           En algunos ejercicios se piden otras actividades específicas.
+                                    Cátedra de Fundamentos de Geología
+
+
+                                                   Ejercicio 1
+
+      Indicá el tipo de pliegue y tipo de discordancia.
+
+      Determiná el tipo de falla y calculá sus rechazos.
+
+
+
+
+      Ejercicio 2
+
+1)   A partir de la observación y análisis de los mapas geológicos (Mapas I y II) determiná:
+
+     a)    Estructuras presentes.
+
+     b)    Rumbo de la falla.
+
+     c)   Orientación del perfil.
+
+     d)    Calcular la distancia horizontal real entre los puntos A y X (mapa I) y C y X (mapa II)
+     teniendo en cuenta que la escala del mapa es 1:20.000.
+
+2)   Realizar los perfiles. Aclará la escala de los mismos.
+
+3)   Calcular los espesores real y aparente (ancho de afloramiento) del estrato de arenisca.
+
+4)   Calcular los rechazos de la falla.
+
+5)   Si existe una discordancia ¿De qué tipo es?
+
+6)   Dibujar la columna estratigráfica.
+
+7)   Escribir la historia geológica.
+          Cátedra de Fundamentos de Geología
+
+
+Mapa I
+
+
+
+
+Mapa II
+                                    Cátedra de Fundamentos de Geología
+
+
+                                                     Ejercicio 3
+
+Reconstruir el mapa geológico con la información de los perfiles A-A' y B-B'.
+
+    1)        Calcular:
+
+         a)    las escalas del mapa y los perfiles
+
+         b)    la inclinación de las capas
+
+         c)    la orientación (Rumbo o Azimut) e inclinación del plano de falla.
+
+    2)        Definir y describir las estructuras presentes.
+
+    3)        Realizar la columna estratigráfica y la historia geológica correspondiente.
+                                 Cátedra de Fundamentos de Geología
+
+
+                                            Ejercicio 4
+
+
+Indicar el tipo de pliegue y graficar todos sus elementos geométricos.
+                                            Ejercicio 5
+
+Indicar tipo de pliegue y graficar todos sus elementos geométricos. Indicar el tipo de discordancia,
+si la hubiera.
+
+
+
+
+REFERENCIAS
+                                           Ejercicio 6
+
+<Se han elegido dos trazas con distintas orientaciones para realizar los perfiles, ¿por qué?
+
